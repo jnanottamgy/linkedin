@@ -1,0 +1,21 @@
+4th place at The Exchange with team SHELF. Two rounds: build a game, then break someone else's.
+
+Round 1: Build it.
+We built Tiny Terra. Type any word and it grows a planet, the same planet on every device. Scorch it or freeze it with the climate sliders, land and walk the surface, crack it open with a meteor, then defend it from meteor waves. No server, no assets, no API keys. All generated in the browser.
+
+Round 2: Break it.
+Then teams swapped code. We got team Insiders' "Haunted by Yourself", a Pac-Man where the ghosts learn how you play.
+
+→ Audited it: 65 issues, including a stored XSS and a respawn bug that could end a whole run in 13 seconds. 73-page report.
+→ Fixed every one that mattered, each with a test.
+→ Extended it: 5 worlds that swap every 15 seconds (rivers, lava, raptors, earthquakes), power-ups, ghosts that call out your habits, and a 3D haunted mansion built from the same maze as the final round.
+
+92 tests passing. 21 FPS to 60 FPS.
+
+Building from zero is one skill. Walking into a stranger's codebase cold and shipping it better is another. This event tested both.
+
+Fourth this time. Not the last time you'll see SHELF on a leaderboard.
+
+Build from zero or inherit someone else's code, which one's harder?
+
+#Hackathon #GameDev #CodeReview #BuildInPublic #MSRIT
