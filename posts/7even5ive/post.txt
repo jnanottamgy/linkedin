@@ -7,7 +7,7 @@ College life lives in 4 apps that never talk: WhatsApp groups, college mail, Goo
 7even5ive connects all four:
 → Forward a WhatsApp message and it becomes a deadline. Claude reads it, code checks every value against your real data.
 → Attendance gives you the exact move: "attend the next 2 DBMS classes".
-→ Real internships stay. Fake "placement cell" mail gets filtered.
+→ Real internships stay, fake "placement cell" mail gets filtered, and every drive tells you if you clear the cut-off.
 → Every PDF filed by subject, a morning briefing read aloud, a phone call when it's urgent.
 
 And it's an MCP server. Plug it into Claude Code, Codex or Cursor and ask your own AI about your semester.
