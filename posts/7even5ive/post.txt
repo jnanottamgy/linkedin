@@ -1,0 +1,25 @@
+75%. Drop below it and you don't sit your exams. So we named our app after it.
+
+7even5ive is an AI agent for a student's whole semester, built at wHACKiest 2026 for Track 1: Make MCP Matter.
+
+College life lives in 4 apps that never talk: WhatsApp groups, college mail, Google Classroom, and a portal that never warns you before you're barred.
+
+7even5ive connects all four:
+→ Forward a WhatsApp message and it becomes a deadline. Claude reads it, code checks every value against your real data.
+→ Attendance gives you the exact move: "attend the next 2 DBMS classes".
+→ Real internships stay. Fake "placement cell" mail gets filtered.
+→ Every PDF filed by subject, a morning briefing read aloud, a phone call when it's urgent.
+
+And it's an MCP server. Plug it into Claude Code, Codex or Cursor and ask your own AI about your semester.
+
+The part I'm proudest of: one gateway for every tool call. Deny by default, Gmail read-only, nothing written without your tap.
+
+Portals have no API, so we built PortMax. It learns a portal once and turns it into tools.
+
+AWS serverless, Bedrock, ElevenLabs, Supabase. 400+ tests.
+
+Built with Kartik and Mohammed Zaid.
+
+Which college app would you plug into your AI first?
+
+#MCP #AgenticAI #AWS #Hackathon #MSRIT
