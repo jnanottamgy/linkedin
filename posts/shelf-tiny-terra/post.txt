@@ -1,0 +1,17 @@
+🪐 4th place at [hackathon name] with team SHELF.
+
+Type any word and Tiny Terra grows a planet from it. The same word always builds the same world, so "blue marble" on my laptop is the exact planet you get on yours.
+
+Then you mess with it:
+→ drag the temperature up and watch it turn to desert, or down until the ice swallows it
+→ land anywhere and walk the surface under that spot's real sky and weather
+→ call down a meteor strike and see the molten core it was hiding
+→ defend it from meteor waves in a game built on top of the planet
+
+No server, no internet, no API keys, not even an image or audio file. Every planet, sound and star is generated in the browser from the word you typed.
+
+[THE EXCHANGE: 1-2 lines on the rival team's project you built]
+
+Fourth this time.
+
+#Hackathon #CreativeCoding #ProceduralGeneration #JavaScript #MSRIT
