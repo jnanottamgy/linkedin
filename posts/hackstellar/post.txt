@@ -1,0 +1,21 @@
+🥈 2nd place at Hackstellar 2026.
+
+In two days we built Complaint Compass. It reads a business's complaints from email, calls, chat and social media, in English, Hindi and Hinglish ("paise kat gaye lekin order nahi bana"), and tells you which problems keep coming back, how many customers each one hits, and what to fix first.
+
+Everyone at a hackathon uses AI. We engineered it so the AI barely has to work.
+
+On a live run of 1,500 complaints:
+→ 96.1% never needed an LLM
+→ 98.4% filed under the right issue
+→ 0.55 s per complaint (median)
+→ $4.33 per 100,000 complaints, against $29.70 if an LLM read every one
+
+Every ranking is a written formula a judge can check with a calculator. No black box.
+
+Thank you to the ACE Club, Department of CSE, Ramaiah Institute of Technology for running Hackstellar, and to our final-round panel, Siddhartha Pandey (Microsoft) and Abhijit Verma (Ribbon Communications), for the sharpest questions of the weekend.
+
+Built with [tag your teammates].
+
+Second this time.
+
+#Hackstellar2026 #Hackathon #AIAgents #MSRIT #BuildInPublic
